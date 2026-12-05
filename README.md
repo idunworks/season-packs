@@ -6,7 +6,11 @@ is one JSON file and a folder of pictures. When it's over, switch it off. Nothin
 to put back in the attic.
 
 It runs live on [idunworks.com](https://idunworks.com/?theme=jul), where a pink chimp in a tomte cap
-crashes down the page on a pulka every half minute.
+crashes down the page on a pulka every half minute. A second site, [rugd.se](https://rugd.se/?season=jul),
+has a different theme and no mascot, and installed it from this README alone; the link sets a cookie,
+[`?season=off`](https://rugd.se/?season=off) takes it away, and the shop and checkout stay plain.
+
+Why it exists: [Holiday decorations you never put away](https://idunworks.com/holiday-decorations-you-never-put-away).
 
 **Status: early (0.1).** One pack so far (Swedish Christmas, `packs/jul`). Easter, Midsommar and
 Halloween are next, one at a time.
