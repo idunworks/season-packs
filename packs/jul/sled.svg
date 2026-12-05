@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -14 240 154" width="240" height="154">
+<!-- The pulka chimp: a dim-witted tomte chimp on a flat red pulka, arms up in
+     lovikavantar. The arms, cap, tongue and snow spray move (the style below);
+     the viewBox leaves room over the head for the flapping cap. Season pack art. -->
+<style>
+	.arm-l {
+		transform-origin: 96px 96px;
+		animation: jul-wave-l 0.42s ease-in-out infinite alternate;
+	}
+	.arm-r {
+		transform-origin: 146px 94px;
+		animation: jul-wave-r 0.38s ease-in-out infinite alternate;
+	}
+	.cap {
+		transform-origin: 100px 46px;
+		animation: jul-flap 0.24s ease-in-out infinite alternate;
+	}
+	.pom {
+		transform-origin: 100px 46px;
+		animation: jul-flap 0.24s ease-in-out infinite alternate;
+	}
+	.tongue {
+		transform-origin: 124px 82px;
+		animation: jul-tongue 0.18s ease-in-out infinite alternate;
+	}
+	.spray {
+		animation: jul-spray 0.3s linear infinite;
+	}
+	@keyframes jul-wave-l {
+		to {
+			transform: rotate(-14deg);
+		}
+	}
+	@keyframes jul-wave-r {
+		to {
+			transform: rotate(16deg);
+		}
+	}
+	@keyframes jul-flap {
+		to {
+			transform: rotate(-9deg) scaleX(0.94);
+		}
+	}
+	@keyframes jul-tongue {
+		to {
+			transform: rotate(14deg) scaleY(1.2);
+		}
+	}
+	@keyframes jul-spray {
+		from {
+			transform: translate(0, 0) scale(1);
+			opacity: 1;
+		}
+		to {
+			transform: translate(-18px, -10px) scale(1.4);
+			opacity: 0.2;
+		}
+	}
+</style>
+	<g stroke="#141114" stroke-linejoin="round" stroke-linecap="round">
+		<!-- snow spray behind -->
+		<g class="spray" fill="#fbf7ee" stroke-width="2.5">
+			<circle cx="24" cy="120" r="8" /><circle cx="12" cy="111" r="5" /><circle cx="35" cy="111" r="4" />
+		</g>
+		<!-- arms up, lovikavantar on (white wool, red and blue edge, pom-pom strings) -->
+		<g class="arm arm-l">
+			<path d="M96 96 C84 74 74 58 66 42" fill="none" stroke-width="13" />
+			<path d="M96 96 C84 74 74 58 66 42" fill="none" stroke="#ff2d87" stroke-width="7" />
+			<path fill="#fbf7ee" stroke-width="3.5" d="M54 44 C46 30 52 14 64 12 C76 10 82 22 80 34 L84 30 C90 28 92 36 88 40 L78 50 C70 56 58 54 54 44 Z" />
+			<path fill="none" stroke="#d7263d" stroke-width="3" d="M56 46 C64 52 74 50 80 44" />
+			<path fill="none" stroke="#2a5bd7" stroke-width="2.5" d="M58 41 C64 46 72 45 78 40" />
+			<path fill="none" stroke-width="2" d="M66 52 L62 64 M72 50 L74 62" />
+			<circle cx="62" cy="66" r="4" fill="#d7263d" stroke-width="2" /><circle cx="75" cy="64" r="4" fill="#2a5bd7" stroke-width="2" />
+		</g>
+		<g class="arm arm-r">
+			<path d="M146 94 C160 72 168 56 178 40" fill="none" stroke-width="13" />
+			<path d="M146 94 C160 72 168 56 178 40" fill="none" stroke="#ff2d87" stroke-width="7" />
+			<path fill="#fbf7ee" stroke-width="3.5" d="M190 42 C198 28 192 12 180 10 C168 8 162 20 164 32 L160 28 C154 26 152 34 156 38 L166 48 C174 54 186 52 190 42 Z" />
+			<path fill="none" stroke="#d7263d" stroke-width="3" d="M188 44 C180 50 170 48 164 42" />
+			<path fill="none" stroke="#2a5bd7" stroke-width="2.5" d="M186 39 C180 44 172 43 166 38" />
+			<path fill="none" stroke-width="2" d="M178 50 L182 62 M172 48 L170 60" />
+			<circle cx="182" cy="64" r="4" fill="#d7263d" stroke-width="2" /><circle cx="169" cy="62" r="4" fill="#2a5bd7" stroke-width="2" />
+		</g>
+		<!-- body in Riot pink fur -->
+		<path fill="#ff2d87" stroke-width="4" d="M92 120 C86 96 100 82 122 82 C144 82 158 96 152 120 Z" />
+		<path fill="none" stroke-width="2" d="M104 96 l4 8 M136 94 l-3 9 M120 90 l0 8" />
+		<!-- head -->
+		<g class="head">
+			<circle cx="96" cy="66" r="11" fill="#f2c230" stroke-width="3.5" />
+			<circle cx="148" cy="64" r="11" fill="#f2c230" stroke-width="3.5" />
+			<circle cx="122" cy="62" r="28" fill="#ff2d87" stroke-width="4" />
+			<path fill="#efe7d6" stroke-width="3.5" d="M102 64 C102 48 114 44 122 50 C130 44 142 48 142 64 C142 82 132 90 122 90 C112 90 102 82 102 64 Z" />
+			<!-- googly eyes, the left one bigger, looking two ways -->
+			<circle cx="112" cy="60" r="9" fill="#fff" stroke-width="3" />
+			<circle cx="133" cy="61" r="6.5" fill="#fff" stroke-width="3" />
+			<circle class="pupil" cx="115" cy="63" r="3.6" fill="#141114" stroke="none" />
+			<circle class="pupil" cx="130" cy="58" r="2.8" fill="#141114" stroke="none" />
+			<!-- open grin, tongue out -->
+			<path fill="#141114" stroke-width="2" d="M110 76 C116 84 130 84 136 75 C132 86 114 88 110 76 Z" />
+			<path class="tongue" fill="#ff6b74" stroke-width="2.5" d="M119 81 C118 90 128 92 129 82 Z" />
+			<!-- the tomte cap, flapping -->
+			<path class="cap" fill="#d7263d" stroke-width="4" d="M96 46 C98 26 114 16 130 18 C150 20 166 14 180 4 C176 20 160 34 148 42 Z" />
+			<circle class="pom" cx="182" cy="6" r="7" fill="#fbf7ee" stroke-width="3" />
+			<path fill="#fbf7ee" stroke-width="3.5" d="M92 48 C92 40 100 38 106 42 C112 36 120 38 124 42 C130 36 140 38 144 42 C150 38 156 42 152 50 C140 46 106 48 92 54 Z" />
+		</g>
+		<!-- the pulka: a flat red plastic sheet with a little upturned front, the rope over it -->
+		<path fill="#ff3b4a" stroke-width="4" d="M44 116 L198 113 C212 113 221 115 219 120 C217 123 210 124 200 124 L58 125 C48 125 42 122 44 116 Z" />
+		<path fill="#c8102e" stroke="none" d="M50 121.5 L213 120.5 C210 123 205 123.6 200 123.6 L58 124.6 C53 124.6 50 123.4 50 121.5 Z" />
+		<path fill="none" stroke="#ffc21a" stroke-width="3" d="M218 117 C232 111 234 97 226 91 C220 87 212 91 210 97" />
+	</g>
+</svg>

@@ -1,0 +1,126 @@
+{
+	"id": "jul",
+	"name": "Swedish Christmas",
+	"tokens": {
+		"day": {
+			"accent": "#ff3b4a",
+			"accent-lit": "#ff6b74",
+			"accent-ink": "#b0102a",
+			"accent-button": "#c8102e",
+			"highlight": "#ffc21a",
+			"shadow": "#1f7a3f",
+			"alert-ink": "#a3122a",
+			"graffiti": "#8cf0d0",
+			"fresh": "#9be36d",
+			"fir": "#0f4a26",
+			"snow": "#fbf7ee",
+			"wall": "#e8eff2",
+			"wall-tint": "#f4f8f9"
+		},
+		"night": {
+			"wall": "#0b1430",
+			"wall-tint": "#0d2230",
+			"wall-ink": "#f4ecdb",
+			"wall-accent": "#ff6b74"
+		}
+	},
+	"copy": {
+		"hero.issue": "Jul issue · Pulka edition",
+		"hero.date": "Julafton 2026",
+		"hero.price.big": "JUL!",
+		"hero.price.small": "ho ho*",
+		"hero.lines.a": "Dear tomte, all I want:",
+		"hero.lines.b": "zero downtime",
+		"hero.lines.c": "and a pulka.",
+		"hero.lines.d": "Nice list?",
+		"hero.lines.e": "Merged.",
+		"hero.lede": "Jul, Swedish style, run by a chimp: we slide down the hill on a stjärtlapp, throw snowballs in lovikavantar and hang a ljusslinga on everything that stands still. The platform keeps shipping while we eat our weight in pepparkakor. Same tees, same prices as in October, now with a hat.",
+		"hero.stickers": [
+			"Ho ho hotfix!",
+			"Kalle Anka at 15:00. Do not deploy.",
+			"Tomte-approved"
+		],
+		"hero.tapMe": "Tomtechimp says…",
+		"hero.tee.line": "Ugly jul tees",
+		"hero.tee.cta": "Shop the tee →",
+		"hero.tee.button": "Wrap a tee for jul →",
+		"hero.tee.kicker": "Under the tree:",
+		"hero.tee.titles": [
+			"A tee under the tree beats socks.",
+			"Ugly jul sweater? Ugly jul TEE.",
+			"Wear it to the julbord.",
+			"Glögg-proof. Probably.",
+			"Tomten prints on demand too.",
+			"Fits over a lovikavante. It does not.",
+			"Ctrl + Alt + Jul."
+		],
+		"sayings": [
+			"Ho ho hotfix.",
+			"Slid down the hill on a stjärtlapp. Prod stayed up. Did I?",
+			"Lovikavantar on. Snowball in hand. Deploying.",
+			"Ljusslinga on everything. Even the server rack.",
+			"Kalle Anka at three. Code freeze at 14:59.",
+			"Nice list: merged. Naughty list: force-pushed.",
+			"Pepparkaka broke in three? Wish granted: three tenants.",
+			"Glögg-driven development. Warm, sticky, works.",
+			"Dear tomte, I want a platform. And a banana.",
+			"All I want for jul is zero downtime.",
+			"Julbord: 200 OK. Sill: 418 I’m a teapot."
+		],
+		"ticker.one": [
+			"God jul",
+			"Ho ho hotfix",
+			"Pulka-powered deploys",
+			"Stjärtlapp CI",
+			"Lovikavantar on",
+			"Ljusslinga on everything",
+			"Snowball-driven development"
+		],
+		"ticker.two": [
+			"Glögg",
+			"Pepparkakor",
+			"Lussekatter",
+			"Kalle Anka 15:00",
+			"Julbord",
+			"Code freeze? Never heard of her",
+			"Tomte-approved"
+		],
+		"nav.stamp": "Lucka #24",
+		"about.kicker": "Jul issue · Meet the tomtechimp",
+		"footer.small": "Tomtechimp says: not suitable for monoliths, or for julbord leftovers.",
+		"dispatches.caption": "Meanwhile, by the julgran…",
+		"oops.404.sfx": "PLASK!",
+		"oops.404.title": "I can has page? Snowed under.",
+		"oops.404.text": "Tomtechimp dug through the snowdrift and under the julgran. This page is not here. Maybe it slid off on a pulka, maybe it never was."
+	},
+	"effects": {
+		"snow": {},
+		"ride": {
+			"sprite": "sled.svg",
+			"first": 2.6,
+			"every": 38,
+			"shout": "OOOK!",
+			"crash": "PLOFF!"
+		},
+		"throw": {
+			"sprite": "mitten.svg",
+			"every": 13,
+			"button": "Snöboll!",
+			"label": "Throw a snowball",
+			"splat": "SPLAT!"
+		},
+		"tree": {
+			"sprite": "julgran.svg",
+			"night": "julgran-night.svg",
+			"blink": "julgran-blink.svg",
+			"spot": "hero"
+		},
+		"lights": {
+			"frame": "lights/frame",
+			"drape": "lights/drape"
+		}
+	},
+	"mascot": {
+		"costume": "costume.svg"
+	}
+}

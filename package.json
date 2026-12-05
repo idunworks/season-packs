@@ -1,0 +1,38 @@
+{
+	"name": "@idunworks/season-packs",
+	"version": "0.1.0",
+	"description": "A holiday coat for any Svelte site: snow, lights that glow at night, a mascot in a hat, a ride across the screen. One JSON file and a folder of pictures.",
+	"license": "MIT",
+	"type": "module",
+	"svelte": "./src/index.js",
+	"exports": {
+		".": {
+			"svelte": "./src/index.js",
+			"default": "./src/index.js"
+		},
+		"./node": "./src/index.node.js"
+	},
+	"files": [
+		"src",
+		"packs"
+	],
+	"scripts": {
+		"test": "node --test"
+	},
+	"peerDependencies": {
+		"svelte": "^5.0.0"
+	},
+	"keywords": [
+		"svelte",
+		"sveltekit",
+		"christmas",
+		"holiday",
+		"theme",
+		"seasonal",
+		"snow"
+	],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/idunworks/season-packs.git"
+	}
+}

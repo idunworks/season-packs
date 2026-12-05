@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1620 2100" width="1620" height="2100">
+<!-- The jul costume for the Riot chimp (cap, specs, beard, glögg nose), drawn in
+     chimp.svg's own 1620 x 2100 coordinates: eyes about (606, 440) and (779, 418),
+     nose (690, 545), mouth y 690, right ear (930, 300). Season pack art. -->
+<g stroke-linejoin="round" stroke-linecap="round">
+  <!-- the cap: a floppy red cone, the tip flopped over the right ear -->
+  <path fill="#d7263d" stroke="#141114" stroke-width="10" d="M452 336 C448 210 540 96 700 52 C860 10 1010 40 1104 150 C1150 204 1170 262 1168 300 L1116 300 C1104 250 1060 196 1000 176 C960 164 924 176 906 204 L930 290 Z"/>
+  <path fill="#9b1328" d="M906 204 C924 176 960 164 1000 176 C1060 196 1104 250 1116 300 L1150 296 C1140 230 1098 168 1030 140 C960 112 900 140 880 200 Z"/>
+  <path fill="none" stroke="#ff5a6e" stroke-width="12" d="M520 250 C560 160 640 110 720 92"/>
+  <!-- a stray off-colour patch: Santa sewed it with the lime from the Black Friday bin -->
+  <path fill="#7cff3a" stroke="#141114" stroke-width="7" d="M770 150 L842 136 L852 196 L780 210 Z"/>
+  <path fill="none" stroke="#141114" stroke-width="4" d="M776 158 L790 150 M836 144 L846 154 M786 204 L776 194 M848 188 L838 198"/>
+  <!-- pom-pom -->
+  <g transform="translate(1146 318)">
+    <circle r="62" fill="#fbf7ee" stroke="#141114" stroke-width="10"/>
+    <path fill="#cfd8e3" d="M-40 22 C-20 46 26 46 46 18 C40 44 10 58 -14 54 C-30 50 -40 36 -40 22 Z"/>
+    <path fill="none" stroke="#141114" stroke-width="5" d="M-30 -18 l10 8 M8 -36 l4 12 M28 -6 l12 2 M-8 14 l6 10"/>
+  </g>
+  <!-- the fur brim: a cloud of puffs, tilted with the head -->
+  <g transform="rotate(-9 690 338)">
+    <g fill="#fbf7ee" stroke="#141114" stroke-width="10">
+      <circle cx="440" cy="340" r="46"/><circle cx="510" cy="322" r="50"/><circle cx="590" cy="336" r="48"/>
+      <circle cx="670" cy="318" r="52"/><circle cx="752" cy="338" r="48"/><circle cx="830" cy="320" r="50"/>
+      <circle cx="904" cy="338" r="46"/><circle cx="950" cy="322" r="36"/>
+    </g>
+    <path fill="#fbf7ee" d="M440 330 L950 318 L950 350 L440 362 Z"/>
+    <g fill="#fbf7ee">
+      <circle cx="440" cy="340" r="40"/><circle cx="510" cy="322" r="44"/><circle cx="590" cy="336" r="42"/>
+      <circle cx="670" cy="318" r="46"/><circle cx="752" cy="338" r="42"/><circle cx="830" cy="320" r="44"/>
+      <circle cx="904" cy="338" r="40"/><circle cx="950" cy="322" r="30"/>
+    </g>
+    <path fill="#cfd8e3" d="M410 368 C470 384 560 378 640 372 C720 366 820 372 930 362 C900 384 820 390 740 386 C660 382 560 392 470 388 C440 386 420 380 410 368 Z"/>
+  </g>
+
+  <!-- the beard: one big cloud from cheek to cheek, over the hand on the chin -->
+  <g fill="#fbf7ee" stroke="#141114" stroke-width="10">
+    <circle cx="546" cy="600" r="48"/><circle cx="548" cy="690" r="54"/><circle cx="574" cy="786" r="58"/>
+    <circle cx="628" cy="868" r="60"/><circle cx="706" cy="914" r="62"/><circle cx="784" cy="870" r="60"/>
+    <circle cx="840" cy="784" r="58"/><circle cx="868" cy="690" r="54"/><circle cx="866" cy="596" r="48"/>
+    <circle cx="856" cy="520" r="36"/><circle cx="546" cy="526" r="34"/>
+  </g>
+  <g fill="#fbf7ee">
+    <circle cx="546" cy="600" r="42"/><circle cx="548" cy="690" r="48"/><circle cx="574" cy="786" r="52"/>
+    <circle cx="628" cy="868" r="54"/><circle cx="706" cy="914" r="56"/><circle cx="784" cy="870" r="54"/>
+    <circle cx="840" cy="784" r="52"/><circle cx="868" cy="690" r="48"/><circle cx="866" cy="596" r="42"/>
+    <circle cx="856" cy="520" r="30"/><circle cx="546" cy="526" r="28"/>
+    <path d="M546 520 L856 512 L870 700 L790 880 L620 880 L548 700 Z"/>
+  </g>
+  <!-- beard shading and curls -->
+  <path fill="#cfd8e3" d="M600 860 C650 920 760 930 820 860 C800 930 740 972 700 972 C650 972 610 920 600 860 Z"/>
+  <path fill="none" stroke="#141114" stroke-width="6" d="M610 760 c16 20 40 20 52 0 M700 820 c16 20 40 20 52 0 M770 740 c14 18 36 18 46 0 M650 680 c14 16 32 16 42 0 M590 650 c10 14 26 14 34 0 M800 640 c10 14 26 14 34 0 M690 900 c12 16 30 16 40 0"/>
+  <!-- the mouth, still smug, a hole in the beard -->
+  <path fill="#141114" d="M650 668 C690 694 742 690 772 664 C760 700 716 716 682 706 C664 700 654 686 650 668 Z"/>
+  <!-- the moustache: two curly lobes under the nose -->
+  <path fill="#fbf7ee" stroke="#141114" stroke-width="10" d="M700 588 C672 566 620 566 584 590 C556 610 548 646 566 664 C578 630 612 622 640 640 C664 654 690 646 704 624 C716 646 744 652 770 636 C798 618 832 624 846 656 C862 634 852 600 822 582 C788 562 732 566 700 588 Z"/>
+  <path fill="none" stroke="#141114" stroke-width="5" d="M620 600 c14 -6 30 -4 40 6 M748 598 c14 -8 30 -6 40 4"/>
+  <!-- the nose pokes out of the moustache, a little red from the cold (and the glögg) -->
+  <ellipse cx="692" cy="552" rx="44" ry="30" fill="#ff5a6e" stroke="#141114" stroke-width="8"/>
+  <ellipse cx="676" cy="542" rx="12" ry="7" fill="#ffd2d8"/>
+
+  <!-- the glasses: round reading specs, slipped half way down -->
+  <g fill="none" stroke="#141114">
+    <circle cx="606" cy="446" r="64" stroke-width="13" fill="#e8f4ff" fill-opacity=".18"/>
+    <circle cx="782" cy="424" r="58" stroke-width="13" fill="#e8f4ff" fill-opacity=".18"/>
+    <path stroke-width="12" d="M668 432 C684 408 708 404 726 414"/>
+    <path stroke-width="11" d="M838 412 L930 372"/>
+    <path stroke-width="11" d="M544 452 L486 446"/>
+  </g>
+  <g fill="none" stroke="#c9a227" stroke-width="4">
+    <circle cx="606" cy="446" r="56"/><circle cx="782" cy="424" r="50"/>
+  </g>
+  <path fill="none" stroke="#fff" stroke-width="8" opacity=".85" d="M566 420 C574 404 588 396 602 394 M746 400 C754 386 766 380 778 378"/>
+</g>
+</svg>

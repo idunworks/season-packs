@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 300" width="220" height="300">
+<!-- The julgran, at night: the ljusslinga glows, every bulb on (julgran-blink.svg on top makes it blink). Season pack art. -->
+<style>
+.bulb { filter: brightness(1.15) drop-shadow(0 0 4px var(--c)) drop-shadow(0 0 9px var(--c)); }
+</style>
+	<g stroke="#141114" stroke-linejoin="round" stroke-linecap="round">
+		<!-- the snowdrift and the trunk -->
+		<path fill="#fbf7ee" stroke-width="5" d="M4 292 C14 266 44 260 66 270 C82 252 128 250 146 266 C166 256 204 262 216 292 Z" />
+		<path fill="#8a5a2b" stroke-width="5" d="M98 226 L124 226 L126 268 L96 268 Z" />
+		<!-- the tiers, bottom first, each a little crooked -->
+		<path fill="#1f7a3f" stroke-width="6" d="M112 128 L204 230 L184 224 L170 236 L152 226 L134 238 L114 226 L94 238 L76 226 L56 236 L40 224 L16 232 Z" />
+		<path fill="#0f4a26" stroke="none" d="M112 128 L204 230 L184 224 L170 236 L152 226 L134 238 L124 228 Z" />
+		<path fill="#1f7a3f" stroke-width="6" d="M110 76 L182 168 L166 162 L152 174 L134 164 L116 176 L98 164 L80 174 L62 164 L38 170 Z" />
+		<path fill="#0f4a26" stroke="none" d="M110 76 L182 168 L166 162 L152 174 L134 164 L120 168 Z" />
+		<path fill="#1f7a3f" stroke-width="6" d="M106 38 L158 110 L142 104 L128 116 L112 106 L96 116 L82 106 L60 112 Z" />
+		<path fill="#0f4a26" stroke="none" d="M106 38 L158 110 L142 104 L128 116 L116 108 Z" />
+		<!-- snow on the branch tips -->
+		<g fill="#fbf7ee" stroke-width="3">
+			<path d="M60 112 C64 104 76 104 82 106 C76 112 66 114 60 112 Z" />
+			<path d="M128 116 C132 108 142 104 150 108 C144 114 134 118 128 116 Z" />
+			<path d="M38 170 C44 160 58 160 62 164 C56 170 46 172 38 170 Z" />
+			<path d="M152 174 C156 166 168 162 176 166 C170 172 160 176 152 174 Z" />
+			<path d="M16 232 C22 222 36 220 40 224 C34 230 24 234 16 232 Z" />
+			<path d="M134 238 C138 230 148 226 156 228 C150 236 140 240 134 238 Z" />
+			<path d="M184 224 C190 218 200 220 204 230 C196 232 188 230 184 224 Z" />
+		</g>
+		<!-- baubles -->
+		<g stroke-width="3">
+			<circle cx="96" cy="124" r="7" fill="#ff3b4a" /><circle cx="136" cy="186" r="8" fill="#ff2d87" />
+			<circle cx="80" cy="190" r="7" fill="#59e3ff" /><circle cx="122" cy="66" r="5.5" fill="#ff2d87" />
+			<circle cx="160" cy="218" r="7" fill="#ffc21a" /><circle cx="62" cy="218" r="6" fill="#ff3b4a" />
+		</g>
+		<g fill="#fff" stroke="none" opacity=".85">
+			<circle cx="93" cy="121" r="2" /><circle cx="133" cy="183" r="2.4" /><circle cx="77" cy="187" r="2" />
+			<circle cx="157" cy="215" r="2" /><circle cx="59" cy="215" r="1.8" />
+		</g>
+		<!-- the ljusslinga: wires, then bulbs -->
+		<path d="M76 96 Q109 111 142 90" fill="none" stroke="#141114" stroke-width="2.4" /><path d="M54 150 Q111 164 168 142" fill="none" stroke="#141114" stroke-width="2.4" /><path d="M32 212 Q112 226 192 204" fill="none" stroke="#141114" stroke-width="2.4" />
+		<ellipse class="bulb" cx="84.25" cy="104.1875" rx="3.6" ry="5" fill="#ff3b4a" stroke-width="1.8" style="--c:#ff3b4a" /><ellipse class="bulb odd" cx="100.75" cy="107.1875" rx="3.6" ry="5" fill="#ffc21a" stroke-width="1.8" style="--c:#ffc21a" /><ellipse class="bulb" cx="117.25" cy="105.6875" rx="3.6" ry="5" fill="#3ddc6a" stroke-width="1.8" style="--c:#3ddc6a" /><ellipse class="bulb odd" cx="133.75" cy="99.6875" rx="3.6" ry="5" fill="#ff2d87" stroke-width="1.8" style="--c:#ff2d87" /><ellipse class="bulb" cx="63.5" cy="157.0833" rx="3.6" ry="5" fill="#59e3ff" stroke-width="1.8" style="--c:#59e3ff" /><ellipse class="bulb odd" cx="82.5" cy="159.75" rx="3.6" ry="5" fill="#ff3b4a" stroke-width="1.8" style="--c:#ff3b4a" /><ellipse class="bulb" cx="101.5" cy="160.4167" rx="3.6" ry="5" fill="#ffc21a" stroke-width="1.8" style="--c:#ffc21a" /><ellipse class="bulb odd" cx="120.5" cy="159.0833" rx="3.6" ry="5" fill="#3ddc6a" stroke-width="1.8" style="--c:#3ddc6a" /><ellipse class="bulb" cx="139.5" cy="155.75" rx="3.6" ry="5" fill="#ff2d87" stroke-width="1.8" style="--c:#ff2d87" /><ellipse class="bulb odd" cx="158.5" cy="150.4167" rx="3.6" ry="5" fill="#59e3ff" stroke-width="1.8" style="--c:#59e3ff" /><ellipse class="bulb" cx="42" cy="218.6094" rx="3.6" ry="5" fill="#ff3b4a" stroke-width="1.8" style="--c:#ff3b4a" /><ellipse class="bulb odd" cx="62" cy="220.9844" rx="3.6" ry="5" fill="#ffc21a" stroke-width="1.8" style="--c:#ffc21a" /><ellipse class="bulb" cx="82" cy="222.2344" rx="3.6" ry="5" fill="#3ddc6a" stroke-width="1.8" style="--c:#3ddc6a" /><ellipse class="bulb odd" cx="102" cy="222.3594" rx="3.6" ry="5" fill="#ff2d87" stroke-width="1.8" style="--c:#ff2d87" /><ellipse class="bulb" cx="122" cy="221.3594" rx="3.6" ry="5" fill="#59e3ff" stroke-width="1.8" style="--c:#59e3ff" /><ellipse class="bulb odd" cx="142" cy="219.2344" rx="3.6" ry="5" fill="#ff3b4a" stroke-width="1.8" style="--c:#ff3b4a" /><ellipse class="bulb" cx="162" cy="215.9844" rx="3.6" ry="5" fill="#ffc21a" stroke-width="1.8" style="--c:#ffc21a" /><ellipse class="bulb odd" cx="182" cy="211.6094" rx="3.6" ry="5" fill="#3ddc6a" stroke-width="1.8" style="--c:#3ddc6a" />
+		<!-- the star, knocked crooked -->
+		<path
+			fill="#ffc21a"
+			stroke-width="5"
+			transform="rotate(-12 106 26)"
+			d="M106 4 L113 19 L130 20 L117 31 L121 48 L106 39 L91 48 L95 31 L82 20 L99 19 Z"
+		/>
+		<!-- presents -->
+		<rect x="134" y="242" width="44" height="34" fill="#ff3b4a" stroke-width="5" />
+		<path fill="none" stroke="#ffc21a" stroke-width="6" d="M156 242 L156 276 M134 258 L178 258" />
+		<path fill="#ffc21a" stroke-width="3" d="M156 242 C146 228 136 236 148 242 Z M156 242 C166 228 176 236 164 242 Z" />
+		<rect x="44" y="252" width="34" height="26" fill="#ff2d87" stroke-width="5" transform="rotate(-6 61 265)" />
+		<path fill="none" stroke="#8cf0d0" stroke-width="5" d="M61 251 L60 278" transform="rotate(-6 61 265)" />
+	</g>
+</svg>
