@@ -8,10 +8,12 @@
 -->
 <script lang="ts">
 	import { checkContract, type SeasonHost, type SeasonPack } from './pack.js';
-	import { effectsCss, packCss } from './css.js';
+	import { seasonStyleTag } from './css.js';
 
 	let { pack, host, base, dev = false }: { pack: SeasonPack; host: SeasonHost; base: string; dev?: boolean } = $props();
-	const css = $derived(packCss(pack, host) + effectsCss(pack, host, base));
+	// the tag is built in css.js: a style tag written in this file would be rewritten by
+	// Svelte preprocessors on some builds and not others (a hydration mismatch)
+	const tag = $derived(seasonStyleTag(pack, host, base));
 
 	$effect(() => {
 		if (!dev) return;
@@ -20,5 +22,5 @@
 </script>
 
 <svelte:head>
-	{@html `<style data-season-tokens="${pack.id}">${css}</style>`}
+	{@html tag}
 </svelte:head>

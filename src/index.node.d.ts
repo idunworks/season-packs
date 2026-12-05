@@ -54,6 +54,8 @@ export function packList(pack: SeasonPack, key: string): string[];
 export function packCss(pack: SeasonPack, host: SeasonHost): string;
 /** The CSS-only effects (the light string, a set piece's day/night/blink). base ends in /. */
 export function effectsCss(pack: SeasonPack, host: SeasonHost, base: string): string;
+/** The whole <style> tag for a pack (colours + CSS-only effects), for server-rendered pages. */
+export function seasonStyleTag(pack: SeasonPack, host: SeasonHost, base: string): string;
 /** Fetch a pack by its folder URL (ending in /) or its season.json. */
 export function loadPack(
 	url: string,

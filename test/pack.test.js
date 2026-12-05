@@ -2,7 +2,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { checkContract, effectsCss, loadPack, packCss, packList, packText, parsePack } from '../src/index.node.js';
+import { checkContract, effectsCss, loadPack, packCss, packList, packText, parsePack, seasonStyleTag } from '../src/index.node.js';
+import { readFileSync as read } from 'node:fs';
 
 const jul = JSON.parse(readFileSync(new URL('../packs/jul/season.json', import.meta.url), 'utf8'));
 
@@ -65,4 +66,15 @@ test('loadPack fetches a folder, and refuses a missing file', async () => {
 	const got = await loadPack('/seasons/jul/', answer(200, jul));
 	assert.equal(got.base, '/seasons/jul/');
 	await assert.rejects(loadPack('/seasons/x/', answer(404, null)), /answered 404/);
+});
+
+test('the style tag is built in JS, never written in a component (preprocessors rewrite those)', () => {
+	const pack = parsePack(jul);
+	const tag = seasonStyleTag(pack, host, '/seasons/jul/');
+	assert.ok(tag.startsWith('<style data-season-tokens="jul">') && tag.endsWith('</style>'));
+	assert.equal(tag, `<style data-season-tokens="jul">${packCss(pack, host)}${effectsCss(pack, host, '/seasons/jul/')}</style>`);
+	for (const f of ['SeasonStyle', 'SeasonLayer', 'SetPiece', 'Snow', 'Ride', 'Throw']) {
+		const src = read(new URL(`../src/${f}.svelte`, import.meta.url), 'utf8').replace(/<style>[\s\S]*?<\/style>\s*$/, '');
+		assert.ok(!/<style[\s>]/.test(src), `${f}.svelte writes a <style> tag outside its own style block`);
+	}
 });

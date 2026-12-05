@@ -98,3 +98,17 @@ export function effectsCss(pack, host, base) {
 	}
 	return out.length ? `${out.join('\n')}\n` : '';
 }
+
+/**
+ * The whole <style> tag for a pack: its colours and its CSS-only effects. Built here in
+ * plain JS, not in a .svelte template: Svelte preprocessors (vite-plugin-svelte's dev CSS
+ * hot reload) rewrite any "<style>" they find in a component's source, even inside a string,
+ * and only on some builds, which made the server's and the browser's tag differ.
+ * @param {SeasonPack} pack
+ * @param {SeasonHost} host
+ * @param {string} base
+ * @returns {string}
+ */
+export function seasonStyleTag(pack, host, base) {
+	return `<style data-season-tokens="${pack.id}">${packCss(pack, host)}${effectsCss(pack, host, base)}</style>`;
+}
