@@ -49,6 +49,15 @@ export function effectsCss(pack, host, base) {
 	const scope = host.scope(pack.id);
 	const night = `${host.night} ${scope}`;
 	const out = [];
+	// still: reduced motion, and the site's own motion switch when the host names one
+	// (host.still, e.g. 'html[data-calm]'): the same rule, once in the media query and
+	// once for the element under the site's still selector
+	/** @param {string} target @param {string} pseudo @param {string} body */
+	const rest = (target, pseudo, body) =>
+		[
+			`@media (prefers-reduced-motion: reduce) {\n\t${target}${pseudo} {\n${body}\n\t}\n}`,
+			...(host.still ? [`${target}:is(${host.still} *)${pseudo} {\n${body.replace(/^\t/gm, '')}\n}`] : [])
+		];
 	const lights = pack.effects.lights;
 	const places = host.places ?? [];
 	if (lights && places.length) {
@@ -64,7 +73,7 @@ export function effectsCss(pack, host, base) {
 				`:where(${scope} ${on}) {\n\tposition: relative;\n}`,
 				`${night} ${on}::before {\n\tfilter: drop-shadow(0 0 5px color-mix(in srgb, var(--season-ui-glow) 55%, transparent));\n\tanimation: ${chase}-frame 1.6s infinite;\n}`,
 				`@keyframes ${chase}-frame {\n\t0%,\n\t49.9% {\n\t\tborder-image-source: ${url(lights.frame, 'a')};\n\t}\n\t50%,\n\t100% {\n\t\tborder-image-source: ${url(lights.frame, 'b')};\n\t}\n}`,
-				`@media (prefers-reduced-motion: reduce) {\n\t${night} ${on}::before {\n\t\tanimation: none;\n\t\tborder-image-source: ${url(lights.frame, 'a')};\n\t}\n}`
+				...rest(`${night} ${on}`, '::before', `\t\tanimation: none;\n\t\tborder-image-source: ${url(lights.frame, 'a')};`)
 			);
 		}
 		if (lights.drape && drapes.length) {
@@ -75,7 +84,7 @@ export function effectsCss(pack, host, base) {
 				...places.filter((p) => p in DRAPES).map((p) => `${scope} [data-season='${p}']::after {\n\t${DRAPES[/** @type {keyof typeof DRAPES} */ (p)]}\n}`),
 				`${night} ${on}::after {\n\tfilter: drop-shadow(0 0 6px color-mix(in srgb, var(--season-ui-glow) 60%, transparent));\n\tanimation: ${chase}-drape 1.6s infinite;\n}`,
 				`@keyframes ${chase}-drape {\n\t0%,\n\t49.9% {\n\t\tbackground-image: ${url(lights.drape, 'a')};\n\t}\n\t50%,\n\t100% {\n\t\tbackground-image: ${url(lights.drape, 'b')};\n\t}\n}`,
-				`@media (prefers-reduced-motion: reduce) {\n\t${night} ${on}::after {\n\t\tanimation: none;\n\t\tbackground-image: ${url(lights.drape, 'a')};\n\t}\n}`
+				...rest(`${night} ${on}`, '::after', `\t\tanimation: none;\n\t\tbackground-image: ${url(lights.drape, 'a')};`)
 			);
 		}
 	}
@@ -92,7 +101,7 @@ export function effectsCss(pack, host, base) {
 			out.push(
 				`${night} [data-season-show='blink'] {\n\tdisplay: block;\n\tanimation: ${blink} 1.6s steps(1) infinite;\n}`,
 				`@keyframes ${blink} {\n\t0% {\n\t\topacity: 1;\n\t}\n\t50% {\n\t\topacity: 0;\n\t}\n}`,
-				`@media (prefers-reduced-motion: reduce) {\n\t${night} [data-season-show='blink'] {\n\t\tdisplay: none;\n\t}\n}`
+				...rest(`${night} [data-season-show='blink']`, '', '\t\tdisplay: none;')
 			);
 		}
 	}

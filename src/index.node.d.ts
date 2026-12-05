@@ -40,6 +40,8 @@ export interface SeasonHost {
 	places?: string[];
 	/** true: you have a mascot a costume can go on; false: no mascot, a pack's costume is left out */
 	mascot?: boolean;
+	/** your own motion switch, as a selector on an ancestor (e.g. 'html[data-calm]'): lights and blinks rest under it, as for reduced motion */
+	still?: string;
 }
 
 /** A season.json, checked; throws one error listing every problem. */

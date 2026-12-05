@@ -122,6 +122,12 @@ seasons/jul/
   button still works; its ball just lands.
 - **Safe to inline.** A pack can only hold plain names, `#hex` colours and paths inside its own folder,
   so nothing in it can break out of the `<style>` tag the colours go in.
+- **Your own calm switch counts too.** If your site has a "less motion" toggle, pass it on:
+  `<SeasonLayer {pack} {base} still={calmOn} />` stops the snow and rides, and `still: 'html[data-calm]'`
+  in the host (a selector your toggle sets) rests the lights and the tree's blink.
+- **Leave an effect out** on one site by handing it a copy of the pack without it, e.g.
+  `{ ...pack, effects: { ...pack.effects, throw: undefined } }` where a fixed button would cover
+  your own (a size picker, a buy button).
 - **Your layout wins.** A marked place gets `position: relative` only when your own CSS doesn't
   position it, so a sticky header stays sticky. The hanging lights reach past the box: a place with
   `overflow: hidden` clips the top few pixels of a drape.

@@ -1,6 +1,6 @@
 {
 	"name": "@idunworks/season-packs",
-	"version": "0.1.3",
+	"version": "0.1.4",
 	"description": "A holiday coat for any Svelte site: snow, lights that glow at night, a mascot in a hat, a ride across the screen. One JSON file and a folder of pictures.",
 	"license": "MIT",
 	"type": "module",

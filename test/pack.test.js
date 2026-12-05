@@ -93,3 +93,20 @@ test('the style tag is built in JS, never written in a component (preprocessors 
 		assert.ok(!/<style[\s>]/.test(src), `${f}.svelte writes a <style> tag outside its own style block`);
 	}
 });
+
+test("a site's own motion switch rests the lights and the blink, as reduced motion does", () => {
+	const pack = parsePack(jul);
+	const css = effectsCss(pack, { ...host, still: 'html[data-calm]' }, '/seasons/jul/');
+	assert.ok(css.includes(":is([data-season='drape-below']):is(html[data-calm] *)::after {\n\tanimation: none;\n\tbackground-image: url('/seasons/jul/lights/drape-a.svg');\n}"));
+	assert.ok(css.includes(":is([data-season='card']):is(html[data-calm] *)::before {\n\tanimation: none;"));
+	assert.ok(css.includes("[data-season-show='blink']:is(html[data-calm] *) {\n\tdisplay: none;\n}"));
+	// still under reduced motion too
+	assert.equal(css.match(/@media \(prefers-reduced-motion: reduce\)/g).length, 3);
+});
+
+test('a host without a motion switch gets exactly the CSS it got before', async () => {
+	const old = await import(process.env.OLD_CSS ?? '../src/css.js');
+	const pack = parsePack(jul);
+	assert.equal(effectsCss(pack, host, '/seasons/jul/'), old.effectsCss(pack, host, '/seasons/jul/'));
+	assert.ok(!effectsCss(pack, host, '/seasons/jul/').includes(' *)'));
+});
