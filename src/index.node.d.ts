@@ -38,7 +38,7 @@ export interface SeasonHost {
 	spots?: string[];
 	/** data-season places the lights may wrap */
 	places?: string[];
-	/** you have a mascot a costume can go on */
+	/** true: you have a mascot a costume can go on; false: no mascot, a pack's costume is left out */
 	mascot?: boolean;
 }
 

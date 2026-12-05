@@ -61,6 +61,21 @@ test('lights wrap the marked places, and stop for reduced motion', () => {
 	assert.ok(css.includes('@media (prefers-reduced-motion: reduce)'));
 });
 
+test("a place keeps its own position (a sticky header stays sticky): the pack's is a fallback", () => {
+	const css = effectsCss(parsePack(jul), host, '/seasons/jul/');
+	// :where() weighs nothing, so any rule of the site's own (position: sticky) wins
+	assert.ok(css.includes(":where(.site.season-jul :is([data-season='drape-below'])) {\n\tposition: relative;\n}"));
+	assert.ok(!/^\.site\.season-jul [^{]*\{\n\tposition: relative;/m.test(css));
+});
+
+test('a site without a mascot says so, and the costume is left out quietly', () => {
+	const pack = parsePack(jul);
+	assert.deepEqual(checkContract(pack, { ...host, mascot: false }), []);
+	const { mascot, ...silent } = host;
+	assert.equal(checkContract(pack, silent).length, 1);
+	assert.match(checkContract(pack, silent)[0], /^mascot\.costume: /);
+});
+
 test('loadPack fetches a folder, and refuses a missing file', async () => {
 	const answer = (status, body) => async () => ({ ok: status === 200, status, json: async () => body });
 	const got = await loadPack('/seasons/jul/', answer(200, jul));

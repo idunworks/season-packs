@@ -32,7 +32,7 @@ pnpm add github:idunworks/season-packs
    	ui: { ink: '#111', accent: 'var(--brand)', font: 'inherit', glow: 'var(--brand-2)' },
    	spots: ['hero'],                      // where a tree may stand
    	places: ['card', 'drape-below'],      // where the lights may go
-   	mascot: true                          // you have a mascot a costume can go on
+   	mascot: true                          // a mascot to dress; false = no mascot, costume left out
    };
    ```
 
@@ -118,6 +118,11 @@ seasons/jul/
   button still works; its ball just lands.
 - **Safe to inline.** A pack can only hold plain names, `#hex` colours and paths inside its own folder,
   so nothing in it can break out of the `<style>` tag the colours go in.
+- **Your layout wins.** A marked place gets `position: relative` only when your own CSS doesn't
+  position it, so a sticky header stays sticky. The hanging lights reach past the box: a place with
+  `overflow: hidden` clips the top few pixels of a drape.
+- **Keep it off the till.** Mount the season where people browse, not where they pay: on a shop,
+  leave the cart, checkout and any designer or editor without it.
 - **Fits or says so.** In development, `checkContract` lists what a pack asks for that your site
   doesn't have (a spot, a place, a mascot).
 - **Run the tests:** `npm test` (plain `node --test`, no dependencies).

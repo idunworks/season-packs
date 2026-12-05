@@ -141,7 +141,8 @@ export function checkContract(pack, host) {
 		out.push(`effects.tree.spot "${spot}": this site has no such spot (it has: ${(host.spots ?? []).join(', ') || 'none'})`);
 	}
 	if (pack.effects.lights && !(host.places ?? []).length) out.push('effects.lights: this site marks no data-season places to wrap');
-	if (pack.mascot && !host.mascot) out.push('mascot.costume: this site has no mascot to dress');
+	// mascot: false is the site saying "no mascot here": the costume is left out, nothing to report
+	if (pack.mascot && host.mascot === undefined) out.push('mascot.costume: this site says nothing about a mascot (mascot: true to dress it, false to leave the costume out)');
 	return out;
 }
 

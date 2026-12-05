@@ -61,7 +61,7 @@ export function effectsCss(pack, host, base) {
 			const on = `:is(${frames.join(', ')})`;
 			out.push(
 				`${scope} ${on}::before {\n\tcontent: '';\n\tposition: absolute;\n\tinset: -17px;\n\tz-index: 4;\n\tborder: 20px solid transparent;\n\tborder-image: var(--season-frame) 40 round;\n\tpointer-events: none;\n}`,
-				`${scope} ${on} {\n\tposition: relative;\n}`,
+				`:where(${scope} ${on}) {\n\tposition: relative;\n}`,
 				`${night} ${on}::before {\n\tfilter: drop-shadow(0 0 5px color-mix(in srgb, var(--season-ui-glow) 55%, transparent));\n\tanimation: ${chase}-frame 1.6s infinite;\n}`,
 				`@keyframes ${chase}-frame {\n\t0%,\n\t49.9% {\n\t\tborder-image-source: ${url(lights.frame, 'a')};\n\t}\n\t50%,\n\t100% {\n\t\tborder-image-source: ${url(lights.frame, 'b')};\n\t}\n}`,
 				`@media (prefers-reduced-motion: reduce) {\n\t${night} ${on}::before {\n\t\tanimation: none;\n\t\tborder-image-source: ${url(lights.frame, 'a')};\n\t}\n}`
@@ -71,7 +71,7 @@ export function effectsCss(pack, host, base) {
 			const on = `:is(${drapes.join(', ')})`;
 			out.push(
 				`${scope} ${on}::after {\n\tcontent: '';\n\tposition: absolute;\n\tleft: 0;\n\tright: 0;\n\theight: 34px;\n\tz-index: 5;\n\tbackground: var(--season-drape) 0 0 / auto 34px repeat-x;\n\tpointer-events: none;\n}`,
-				`${scope} ${on} {\n\tposition: relative;\n}`,
+				`:where(${scope} ${on}) {\n\tposition: relative;\n}`,
 				...places.filter((p) => p in DRAPES).map((p) => `${scope} [data-season='${p}']::after {\n\t${DRAPES[/** @type {keyof typeof DRAPES} */ (p)]}\n}`),
 				`${night} ${on}::after {\n\tfilter: drop-shadow(0 0 6px color-mix(in srgb, var(--season-ui-glow) 60%, transparent));\n\tanimation: ${chase}-drape 1.6s infinite;\n}`,
 				`@keyframes ${chase}-drape {\n\t0%,\n\t49.9% {\n\t\tbackground-image: ${url(lights.drape, 'a')};\n\t}\n\t50%,\n\t100% {\n\t\tbackground-image: ${url(lights.drape, 'b')};\n\t}\n}`,
