@@ -109,7 +109,7 @@ seasons/jul/
 
 | Effect | What it does | Settings |
 |---|---|---|
-| `snow` | flakes in three depths, over everything, never in the way | none |
+| `snow` | a still blanket of flakes in three depths and a few single flakes falling, over everything, never in the way; light on slow machines (only the falling flakes move, by transform) | none |
 | `lights` | a string of lights round every `data-season` box; off by day, glowing and chasing at night | `frame`, `drape` |
 | `ride` | the sprite slides down the screen now and then, and crashes | `sprite`, `first`, `every`, `shout`, `crash` |
 | `throw` | a sprite pops up and throws something that splats; a button throws on demand | `sprite`, `every`, `button`, `label`, `splat` |
